@@ -4,7 +4,6 @@ requests
 pandas
 numpy
 scikit-learn
-tensorflow==2.18.0
 pillow
 matplotlib
 seaborn
